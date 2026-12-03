@@ -45,7 +45,7 @@ export function StimulusLanding() {
           <p className="hero-copy">
             Find out if you may qualify for available stimulus assistance with a quick, secure eligibility check.
           </p>
-          <a className="cta-button" href="https://www.usa.gov/benefits" target="_blank" rel="noreferrer">
+          <a className="cta-button" href="https://wetcj.site/28JHMQ8P/8KRTR28" target="_blank" rel="noreferrer">
             CHECK NOW <span aria-hidden="true">→</span>
           </a>
           <p className="trust-note">
