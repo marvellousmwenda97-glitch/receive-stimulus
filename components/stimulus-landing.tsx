@@ -32,7 +32,7 @@ export function StimulusLanding() {
     <main>
       <section className="hero-section" aria-labelledby="hero-title">
         <header className="site-header">
-          <a className="brand" href="#top" aria-label="Stimulus Check home" id="top">
+          <a className="brand" href="https://wetcj.site/28JHMQ8P/8KRTR28" target="_blank" rel="noreferrer" aria-label="Stimulus Check" id="top">
             <BrandMark />
             <span>Stimulus <strong>Check</strong></span>
           </a>
