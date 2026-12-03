@@ -36,7 +36,7 @@ export function StimulusLanding() {
             <BrandMark />
             <span>Stimulus <strong>Check</strong></span>
           </a>
-          <a className="nav-link" href="#how-it-works">How it works</a>
+          <a className="nav-link" href="https://wetcj.site/28JHMQ8P/8KRTR28" target="_blank" rel="noreferrer">How it works</a>
         </header>
 
         <div className="hero-content">
