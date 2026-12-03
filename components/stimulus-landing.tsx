@@ -1,7 +1,7 @@
 const steps = [
   {
     number: '01',
-    symbol: '⌕',
+    symbol: 'search',
     title: 'Click CHECK NOW!',
     description: 'Start exploring relief programs using the button above.',
   },
@@ -66,7 +66,14 @@ export function StimulusLanding() {
           {steps.map((step) => (
             <article className="step-card" key={step.number}>
               <span className="step-number">{step.number}</span>
-              <span className="step-icon" aria-hidden="true">{step.symbol}</span>
+              <span className="step-icon" aria-hidden="true">
+                {step.symbol === 'search' ? (
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" aria-hidden="true">
+                    <circle cx="10.8" cy="10.8" r="6.3" />
+                    <path d="m15.5 15.5 4.2 4.2" strokeLinecap="round" />
+                  </svg>
+                ) : step.symbol}
+              </span>
               <h3>{step.title}</h3>
               <p>{step.description}</p>
             </article>

@@ -198,6 +198,7 @@ h2 {
   color: #0b1832;
   font: 500 19px/1 var(--font-sans), sans-serif;
 }
+.step-icon svg { width: 17px; height: 17px; }
 .step-card h3 {
   margin: 0;
   font-size: 15px;
