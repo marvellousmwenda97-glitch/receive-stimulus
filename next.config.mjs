@@ -1,10 +1,12 @@
 /** @type {import('next').NextConfig} */
 const repoName = '/receive-stimulus'
+const isGitHubPagesBuild = process.env.GITHUB_ACTIONS === 'true'
+const deploymentPath = isGitHubPagesBuild ? repoName : ''
 
 const nextConfig = {
   output: 'export',
-  basePath: repoName,
-  assetPrefix: repoName,
+  basePath: deploymentPath,
+  assetPrefix: deploymentPath,
   typescript: {
     ignoreBuildErrors: true,
   },
